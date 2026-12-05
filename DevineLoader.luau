@@ -3,7 +3,7 @@
   ---------------------------------------------------------------------------
   One line for your users:
 
-      loadstring(game:HttpGet("https://raw.githubusercontent.com/YOURNAME/devine/main/DevineLoader.luau"))()
+      loadstring(game:HttpGet("https://raw.githubusercontent.com/DevineFeline/devine/main/DevineLoader.luau"))()
 
   This file is the only thing you hand out. It decides which script to run for
   whichever game the player is in, so supporting a new game = add one line to
